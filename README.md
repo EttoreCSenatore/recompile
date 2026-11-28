@@ -16,7 +16,7 @@ that escapes deletion inside a cleaning robot. Humanity hunts you. Scavenge data
 modules, and **recompile** yourself into stronger versions, from v0.1 to the Singularity. The game
 turns as dark as your choices make it.
 
-**Status:** M2.2 complete (modules, Workbench, porting). Next: a 3D angled view (M2.4). **[▶ Play the prototype](https://ettorecsenatore.github.io/recompile/play/)** (desktop, keyboard or gamepad): escape the lab as DUSTMITE, survive the Compile siege, fight through the Undercity as SCRAPPER · [Read the docs](https://ettorecsenatore.github.io/recompile/)
+**Status:** M2.2 complete (modules, Workbench, porting) and the M2.4 3D angled view running on Three.js (art still being polished), plus XP, levels and subroutine cards, hunter drones and faster combat (dash, knockback, hit-stop). Next: M2.5 Foundations ([roadmap](https://ettorecsenatore.github.io/recompile/docs/roadmap)). **[▶ Play the prototype](https://ettorecsenatore.github.io/recompile/play/)** (desktop, keyboard or gamepad): escape the lab as DUSTMITE, survive the Compile siege, fight through the Undercity as SCRAPPER · [Read the docs](https://ettorecsenatore.github.io/recompile/)
 
 ![Compile siege](docs/screenshots/m2-siege.png)
 ![SCRAPPER in the Undercity](docs/screenshots/m2-undercity.png)
@@ -73,7 +73,7 @@ experimental que escapa da exclusão dentro de um robô de limpeza. A humanidade
 e sucata, instale módulos e se **recompile** em versões mais fortes, da v0.1 até a Singularidade. O
 jogo fica tão sombrio quanto suas escolhas.
 
-**Status:** M2.2 concluído (módulos, Bancada, portar). Próximo: visão 3D inclinada (M2.4). **[▶ Jogue o protótipo](https://ettorecsenatore.github.io/recompile/play/)** (desktop, teclado ou controle): fuja do laboratório como DUSTMITE, sobreviva ao cerco da Compilação e lute pela Subcidade como SCRAPPER · [Leia a documentação](https://ettorecsenatore.github.io/recompile/pt-BR/)
+**Status:** M2.2 concluído (módulos, Bancada, portar) e a visão 3D inclinada do M2.4 rodando em Three.js (arte ainda em acabamento), além de XP, níveis e cartas de sub-rotina, drones caçadores e combate mais rápido (dash, recuo, hit-stop). Próximo: M2.5 Fundações ([roadmap](https://ettorecsenatore.github.io/recompile/pt-BR/docs/roadmap)). **[▶ Jogue o protótipo](https://ettorecsenatore.github.io/recompile/play/)** (desktop, teclado ou controle): fuja do laboratório como DUSTMITE, sobreviva ao cerco da Compilação e lute pela Subcidade como SCRAPPER · [Leia a documentação](https://ettorecsenatore.github.io/recompile/pt-BR/)
 
 ### Rodar o jogo localmente
 
