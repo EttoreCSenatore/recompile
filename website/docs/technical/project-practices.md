@@ -16,8 +16,8 @@ the same languages. This page compares the two projects and turns what is worth 
 
 | Practice | Kaladrius | RECOMPILE today | Verdict |
 |---|---|---|---|
-| Licence | Apache 2.0, plus a `NOTICE` that keeps the name and logo out of it | **No licence at all**: legally nobody may reuse anything | **Adopt** (your choice of licence) |
-| Contributor docs | `CONTRIBUTING`, `SECURITY`, `CODE_OF_CONDUCT`, `CODEOWNERS` | None | **Adopt** (short versions) |
+| Licence | Apache 2.0, plus a `NOTICE` that keeps the name and logo out of it | No licence at all (until step 1) | **Adopted**: Apache 2.0 + `NOTICE` |
+| Contributor docs | `CONTRIBUTING`, `SECURITY`, `CODE_OF_CONDUCT`, `CODEOWNERS` | None (until step 1) | **Adopted** (short versions) |
 | README | Current version, CI badge, demo link, task table, three languages | Bilingual, but the status still says "M2.2, next: 3D" | **Adopt**: keep it current, checked by a test |
 | Version number | SemVer, `0.x` until real use, one source of truth | `package.json` frozen at `0.1.0`, no tags, no releases | **Adopt** |
 | Release notes | `releases.yaml` feeds the in-app "What's new", the API, the footer and GitHub Releases | Only the roadmap and PR descriptions | **Adapt**: one `releases` file feeding an in-game "What's new", a docs changelog and GitHub Releases |
@@ -41,12 +41,12 @@ done before (or between) the gameplay milestones.
 
 ### Step 1: Licence and the front door
 
-- [ ] **Choose a licence** (decision for the owner). Suggested: MIT or Apache 2.0 for the code; the story,
-      names and logo kept out of it with a `NOTICE`, like Kaladrius does. Third-party models stay CC0 (see `CREDITS.md`).
-- [ ] `LICENSE`, `NOTICE`, short `CONTRIBUTING.md` (branch, tests, both languages), `SECURITY.md`,
-      `CODE_OF_CONDUCT.md`.
-- [ ] README: current status (M2.4 done), version, CI badge, play link, a task table (dev, test, e2e, docs,
-      import scripts).
+- [x] **Licence: Apache 2.0** (owner's choice, 2026-11-30) for the code and the docs. The `NOTICE` keeps the
+      RECOMPILE name, logo and character names out of it, like Kaladrius does. Third-party models stay CC0 (see `CREDITS.md`).
+- [x] `LICENSE`, `NOTICE`, short `CONTRIBUTING.md` (branch, tests, both languages, CC0 assets), `SECURITY.md`
+      (private reports through GitHub), `CODE_OF_CONDUCT.md` (Contributor Covenant 2.1).
+- [x] README: current status, CI and licence badges, play link, current controls, licence and contributing section.
+      (The version number comes with step 2.)
 
 ### Step 2: Versions and "What's new"
 
