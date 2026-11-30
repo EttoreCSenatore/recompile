@@ -1,0 +1,11 @@
+RECOMPILE
+Copyright 2026 Ettore Senatore
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The name "RECOMPILE", the game's logo and the names of its characters (such as ECHO-7) identify
+this project. The licence does not grant permission to use them (Apache License 2.0, section 6),
+except to describe where your work comes from. A fork must use a different name.
+
+Third-party assets keep their own licences. The 3D models and textures in game/public/models/ are
+by Quaternius, released under CC0 1.0 (public domain); see CREDITS.md for the list.

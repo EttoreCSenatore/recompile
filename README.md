@@ -5,6 +5,9 @@
 
 ![RECOMPILE docs home](docs/screenshots/home.png)
 
+[![CI](https://github.com/EttoreCSenatore/recompile/actions/workflows/ci.yml/badge.svg)](https://github.com/EttoreCSenatore/recompile/actions/workflows/ci.yml)
+[![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
+
 **[English](#english) · [Português](#português)**
 
 ---
@@ -31,7 +34,7 @@ npm test           # unit tests (Vitest)
 npm run build && npm run e2e   # production build + Playwright smoke test
 ```
 
-Controls: `E` modules/Workbench · `WASD` move · mouse aim · `LMB`/`Space` attack (v1) · `Q` ability · hold `F` hack, scavenge, compile · `Shift` sneak · `Esc` pause. Gamepad: sticks, `RT` attack, `X` ability, `RB` interact, `L3` sneak.
+Controls: `WASD` move · mouse aim · `LMB` attack (v1) · `Space` dash · `Q` ability · hold `F` hack, scavenge, compile · `Shift` sneak · `E` modules/Workbench · `1`–`3` pick a subroutine · `Esc` pause. Gamepad: sticks, `RT` attack, `A` dash, `X` ability, `RB` interact, `Y` modules, `L3` sneak.
 
 ### Documentation
 
@@ -61,8 +64,16 @@ npm run build                  # static build of both languages
 recompile/
 ├── website/   # Documentation (Docusaurus, EN + PT-BR)
 ├── game/      # The game (TypeScript + Three.js + Vite)
+├── scripts/   # Import scripts for the CC0 model packs
 └── docs/      # Screenshots and assets for READMEs
 ```
+
+### License and contributing
+
+The code and docs are open source under the [Apache License 2.0](LICENSE). The RECOMPILE name,
+logo and character names are not covered by it (see [NOTICE](NOTICE)); third-party 3D models are
+CC0 (see [CREDITS.md](CREDITS.md)). Contributions are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md),
+[SECURITY.md](SECURITY.md) and the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ---
 
@@ -85,7 +96,7 @@ npm test           # testes unitários (Vitest)
 npm run build && npm run e2e   # build de produção + teste de fumaça com Playwright
 ```
 
-Controles: `WASD` move · mouse mira · `LMB`/`Espaço` ataca (v1) · `Q` habilidade · segurar `F` hackeia, cata sucata, compila · `Shift` furtivo · `Esc` pausa. Controle: analógicos, `RT` ataca, `X` habilidade, `RB` interage, `L3` furtivo.
+Controles: `WASD` move · mouse mira · `LMB` ataca (v1) · `Espaço` dash · `Q` habilidade · segurar `F` hackeia, cata sucata, compila · `Shift` furtivo · `E` módulos/Bancada · `1`–`3` escolhe uma sub-rotina · `Esc` pausa. Controle: analógicos, `RT` ataca, `A` dash, `X` habilidade, `RB` interage, `Y` módulos, `L3` furtivo.
 
 ### Documentação
 
@@ -108,3 +119,10 @@ npm run build                  # build estática dos dois idiomas
 | Roadmap | Marcos M0–M7 |
 
 ![Página de Alinhamento em português](docs/screenshots/alignment-pt.png)
+
+### Licença e contribuições
+
+O código e a documentação são open source sob a [Apache License 2.0](LICENSE). O nome RECOMPILE, o
+logo e os nomes dos personagens não estão cobertos por ela (veja o [NOTICE](NOTICE)); os modelos 3D
+de terceiros são CC0 (veja o [CREDITS.md](CREDITS.md)). Contribuições são bem-vindas: veja o
+[CONTRIBUTING.md](CONTRIBUTING.md), o [SECURITY.md](SECURITY.md) e o [Código de Conduta](CODE_OF_CONDUCT.md).

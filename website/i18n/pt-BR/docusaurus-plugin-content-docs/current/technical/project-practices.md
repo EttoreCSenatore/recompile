@@ -16,8 +16,8 @@ falam as mesmas línguas. Esta página compara os dois projetos e transforma o q
 
 | Prática | Kaladrius | RECOMPILE hoje | Veredito |
 |---|---|---|---|
-| Licença | Apache 2.0, mais um `NOTICE` que deixa nome e logo de fora | **Nenhuma licença**: legalmente ninguém pode reaproveitar nada | **Adotar** (licença à sua escolha) |
-| Docs para quem contribui | `CONTRIBUTING`, `SECURITY`, `CODE_OF_CONDUCT`, `CODEOWNERS` | Nenhum | **Adotar** (versões curtas) |
+| Licença | Apache 2.0, mais um `NOTICE` que deixa nome e logo de fora | Nenhuma licença (até o passo 1) | **Adotada**: Apache 2.0 + `NOTICE` |
+| Docs para quem contribui | `CONTRIBUTING`, `SECURITY`, `CODE_OF_CONDUCT`, `CODEOWNERS` | Nenhum (até o passo 1) | **Adotado** (versões curtas) |
 | README | Versão atual, selo do CI, link da demo, tabela de tarefas, três línguas | Bilíngue, mas o status ainda diz "M2.2, próximo: 3D" | **Adotar**: mantê-lo atual, conferido por um teste |
 | Número de versão | SemVer, `0.x` até o uso real, uma fonte única | `package.json` parado em `0.1.0`, sem tags nem releases | **Adotar** |
 | Notas de versão | `releases.yaml` alimenta o "Novidades" do app, a API, o rodapé e os GitHub Releases | Só o roadmap e as descrições dos PRs | **Adaptar**: um arquivo de `releases` alimentando um "Novidades" no jogo, um changelog na documentação e os GitHub Releases |
@@ -41,12 +41,12 @@ antes (ou entre) os marcos de gameplay.
 
 ### Passo 1: Licença e a porta de entrada
 
-- [ ] **Escolher uma licença** (decisão do dono). Sugestão: MIT ou Apache 2.0 para o código; história, nomes e
-      logo fora dela com um `NOTICE`, como faz o Kaladrius. Os modelos de terceiros continuam CC0 (ver `CREDITS.md`).
-- [ ] `LICENSE`, `NOTICE`, `CONTRIBUTING.md` curto (branch, testes, as duas línguas), `SECURITY.md`,
-      `CODE_OF_CONDUCT.md`.
-- [ ] README: status atual (M2.4 concluído), versão, selo do CI, link para jogar, uma tabela de tarefas (dev,
-      testes, e2e, documentação, scripts de importação).
+- [x] **Licença: Apache 2.0** (escolha do dono, 30/11/2026) para o código e a documentação. O `NOTICE` deixa de fora
+      o nome RECOMPILE, o logo e os nomes dos personagens, como faz o Kaladrius. Os modelos de terceiros continuam CC0 (ver `CREDITS.md`).
+- [x] `LICENSE`, `NOTICE`, `CONTRIBUTING.md` curto (branch, testes, as duas línguas, assets CC0), `SECURITY.md`
+      (relatos privados pelo GitHub), `CODE_OF_CONDUCT.md` (Contributor Covenant 2.1).
+- [x] README: status atual, selos do CI e da licença, link para jogar, controles atuais, seção de licença e contribuições.
+      (O número de versão chega no passo 2.)
 
 ### Passo 2: Versões e "Novidades"
 
