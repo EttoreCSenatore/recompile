@@ -22,7 +22,7 @@
     "@types/node": "^25.9.12",
     "@types/three": "^0.187.0",
     "eslint": "^10.15.0",
-    "typescript": "~6.0.2",
+    "typescript": "~7.0.2",
     "typescript-eslint": "^8.72.2",
     "vite": "^8.4.0",
     "vitest": "^5.1.2"
