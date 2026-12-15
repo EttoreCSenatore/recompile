@@ -6,6 +6,9 @@ import { Renderer3D } from './Renderer3D';
 
 const STEP = 1 / 60; // fixed simulation step
 const MOUSE_AIM_MS = 3000;
+/** Keys the browser uses to activate a focused link or control; the game leaves them alone there. */
+const ACTIVATION_KEYS = new Set(['Enter', 'NumpadEnter', 'Space']);
+const INTERACTIVE = 'a[href], button, input, select, textarea, [contenteditable]:not([contenteditable="false"])';
 
 /** Gamepad buttons (standard mapping). */
 const PAD = { A: 0, B: 1, X: 2, Y: 3, R1: 5, R2: 7, START: 9, L3: 10, UP: 12, DOWN: 13 } as const;
@@ -61,6 +64,9 @@ export class Game {
     const canvas = this.view.canvas;
     window.addEventListener('keydown', (e) => {
       if (e.ctrlKey || e.metaKey || e.altKey) return;
+      // Enter/Space on a focused link or control activates it (e.g. the "design docs" link),
+      // instead of starting or steering the game.
+      if (ACTIVATION_KEYS.has(e.code) && e.target instanceof Element && e.target.closest(INTERACTIVE)) return;
       this.down.add(e.code);
       if (!e.repeat) this.pressed.add(e.code);
       if (['Space', 'ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'Enter'].includes(e.code)) e.preventDefault();
