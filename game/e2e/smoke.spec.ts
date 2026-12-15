@@ -29,3 +29,17 @@ test('boots, plays and pauses without errors or CSP violations', async ({ page }
 
   expect(problems).toEqual([]);
 });
+
+// Issue #43: Enter on the focused "design docs" link must open the docs, not start the game.
+test('Enter on the focused design docs link follows it instead of starting the game', async ({ page }) => {
+  await page.goto('./?seed=1234');
+  await page.waitForFunction(() => (window.__recompile?.().frames ?? 0) > 10);
+
+  const docs = page.getByRole('link', { name: 'design docs' });
+  await docs.focus();
+  await expect(docs).toBeFocused();
+  const href = await docs.evaluate((a) => (a as HTMLAnchorElement).href);
+
+  await page.keyboard.press('Enter');
+  await page.waitForURL(href);
+});
