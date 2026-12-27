@@ -14,13 +14,13 @@
     "e2e": "playwright test"
   },
   "dependencies": {
-    "three": "^0.187.0"
+    "three": "^0.188.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@playwright/test": "^1.66.1",
     "@types/node": "^25.9.13",
-    "@types/three": "^0.187.0",
+    "@types/three": "^0.188.0",
     "eslint": "^10.17.0",
     "typescript": "~6.0.2",
     "typescript-eslint": "^8.76.0",
